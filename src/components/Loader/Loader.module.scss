@@ -1,0 +1,43 @@
+.wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 285px;
+    // padding-bottom: 3441px;
+}
+
+.wave {
+    display: flex;
+    gap: 6px;
+    align-items: center; 
+}
+
+.bar {
+    width: 12px;
+    height: var(--h, 20px);
+    background: linear-gradient(136deg, #bce8ff 0%, rgba(218, 244, 255, 0.94) 48.56%, rgba(191, 216, 255, 0.89) 78.37%, rgba(164, 188, 255, 0.85) 100%);;
+    border-radius: 50px;
+    transform-origin: bottom center;
+    animation: pulse 1.1s cubic-bezier(.2, .8, .2, 1) infinite;
+    animation-delay: var(--delay, 0s);
+    box-shadow: 0 2px 8px rgba(80, 150, 200, 0.08);
+}
+
+
+@keyframes pulse {
+    0% {
+        opacity: 0.65;
+    }
+
+    30% {
+        opacity: 1;
+    }
+
+    60% {
+        opacity: 0.8;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}
